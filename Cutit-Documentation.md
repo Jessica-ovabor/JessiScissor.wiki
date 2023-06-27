@@ -1,6 +1,6 @@
-Welcome to the Cutit wiki!
 
-# Cutit Full Stack Project Documentation
+
+# Cutit Project Documentation
 
 This documentation provides an overview and step-by-step guide for the cutit project, a full-stack web application developed using Flask, HTML, CSS, JavaScript, and Bootstrap. cutit is a web-based tool for managing and organizing your url collection.
 
