@@ -103,4 +103,4 @@ Contributions to the cutit project are welcome. If you would like to contribute,
 5. Submit a pull request to the main repository, explaining your changes and the rationale behind them.
 
 ## License
-The Scissors project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to modify and distribute the project as per the terms of the license.
+The Cutit project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Feel free to modify and distribute the project as per the terms of the license.
