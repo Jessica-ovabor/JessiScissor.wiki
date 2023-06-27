@@ -1,8 +1,8 @@
-Welcome to the JessiScissor wiki!
+Welcome to the Cutit wiki!
 
-# JessiScissor Full Stack Project Documentation
+# Cutit Full Stack Project Documentation
 
-This documentation provides an overview and step-by-step guide for the Scissors project, a full-stack web application developed using Python, HTML, CSS, JavaScript, and Bootstrap. Scissors is a web-based tool for managing and organizing your scissor collection.
+This documentation provides an overview and step-by-step guide for the cutit project, a full-stack web application developed using Flask, HTML, CSS, JavaScript, and Bootstrap. cutit is a web-based tool for managing and organizing your url collection.
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -15,35 +15,35 @@ This documentation provides an overview and step-by-step guide for the Scissors 
 8. [License](#license)
 
 ## Introduction
-The Scissors project is a web application designed to help users manage their scissor collection. It provides features for adding, editing, and organizing scissors, as well as searching for specific scissors based on various criteria.
+The cutit project is a web application designed to help users manage their url collection. It provides features for adding, editing, and organizing url, as well as customizing url based on brand needs.
 
 ## Features
-The Scissors project includes the following key features:
+The cutit project includes the following key features:
 - User registration and authentication
-- Scissor creation, editing, and deletion
-- Categorization and tagging of scissors
-- Search functionality based on different attributes
+- URL creation, editing, and deletion
+- Analytics
+- QR code generation
 - User-friendly interface with responsive design using Bootstrap
 
 ## Technologies Used
-The Scissors project is built using the following technologies and frameworks:
-- Python: Backend development and server-side logic
+Cutit is built using the following technologies and frameworks:
+- Flask: Backend development and server-side logic
 - HTML: Markup language for structuring web pages
 - CSS: Styling and presentation of web pages
 - JavaScript: Client-side scripting for interactivity
 - Bootstrap: Front-end framework for responsive design and styling
 
 ## Installation and Setup
-To install and set up the Scissors project on your local development environment, follow these steps:
+To install and set up the cutit project on your local development environment, follow these steps:
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/scissors.git
+   git clone https://github.com/Jessica-ovabor/JessiScissor.git
    ```
 
 2. Navigate to the project directory:
    ```
-   cd scissors
+   cd JessiScissor
    ```
 
 3. Create and activate a virtual environment (optional but recommended):
@@ -54,7 +54,7 @@ To install and set up the Scissors project on your local development environment
 
 4. Install the required dependencies:
    ```
-   pip install -r requirements.txt
+   pip install -r requirement.txt
    ```
 
 5. Set up the database:
@@ -69,30 +69,30 @@ To install and set up the Scissors project on your local development environment
    python manage.py runserver
    ```
 
-7. Open a web browser and visit `http://localhost:5000` to access the Scissors application.
+7. Open a web browser and visit `http://localhost:5000` to access the cutit application.
 
 ## Usage
-Once the Scissors application is set up and running, you can perform the following actions:
+Once the Cutit application is set up and running, you can perform the following actions:
 
 - Register a new user account or log in with an existing account.
-- Add new scissors to your collection by providing the necessary details.
-- Edit or delete existing scissors from your collection.
-- Categorize and tag scissors to organize them effectively.
-- Use the search functionality to find scissors based on different attributes.
-- Navigate through the user-friendly interface to manage your scissor collection efficiently.
+- Add new URL to your collection by providing the necessary details.
+- Edit or delete existing URL from your collection.
+- Track the number of visit or clicks.
+- Generate QR code.
+- Navigate through the user-friendly interface to manage your URL collection efficiently.
 
 ## Project Structure
-The Scissors project follows a common project structure for a Python-based web application. The main components and directories include:
+The Cutit project follows a common project structure for a Python-based web application. The main components and directories include:
 
 - `app`: Contains the application logic and routes.
 - `static`: Holds static files such as CSS, JavaScript, and images.
 - `templates`: Contains HTML templates for rendering web pages.
 - `migrations`: Manages database migrations using Flask-Migrate.
-- `config.py`: Configuration file for the application.
-- `requirements.txt`: Lists the required Python dependencies.
+- `settings.py`: Configuration file for the application.
+- `requirement.txt`: Lists the required Python dependencies.
 
 ## Contributing
-Contributions to the Scissors project are welcome. If you would like to contribute, please follow these steps:
+Contributions to the cutit project are welcome. If you would like to contribute, please follow these steps:
 
 1. Fork the repository.
 2. Create a new branch for your feature or bug fix.
